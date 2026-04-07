@@ -32,8 +32,6 @@ def designer_2():
     laptop.release()
     drawing_tablet.release()
 
-print("=== SIMULASI DEADLOCK DESAINER DIMULAI ===")
-
 # Thread
 t1 = threading.Thread(target=designer_1)
 t2 = threading.Thread(target=designer_2)
